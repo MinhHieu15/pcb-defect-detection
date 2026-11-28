@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+runs/
+train.log
+*.pt
+!weights/*.pt

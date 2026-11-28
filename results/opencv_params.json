@@ -1,0 +1,6 @@
+{
+  "min_area": 20,
+  "pad": 8,
+  "margin": 16,
+  "open_k": 5
+}
