@@ -1,6 +1,6 @@
-# PCB Defect Inspection: Classical OpenCV vs YOLOv8
+# PCB Defect Detection: Classical OpenCV vs YOLOv8
 
-Automated optical inspection (AOI) of bare printed circuit boards on the public
+Finding and classifying defects on bare printed circuit boards using the public
 [DeepPCB](https://github.com/tangsanli5201/DeepPCB) dataset. Two approaches are
 built and scored with the same evaluation code on the same 500 test images:
 

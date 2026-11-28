@@ -1,4 +1,4 @@
-"""Classical AOI baseline: template differencing + rule-based defect classification.
+"""Classical OpenCV baseline: template differencing + rule-based defect classification.
 
 Pipeline for one (test, template) pair, both already aligned and binarized:
   1. copper masks (copper is dark in DeepPCB images)
