@@ -109,6 +109,11 @@ python visualize.py --weights ../weights/yolov8n_deeppcb.pt
 - Next: feed the template as a second input channel to the detector, try
   super-resolution for tiny defects, and test on real (non-synthetic) defects.
 
+## Second experiment: anomaly detection on assembled boards (VisA)
+[visa_patchcore/](visa_patchcore/README.md) covers a different problem: deciding whether an assembled TP4056 board (VisA PCB4) is good or defective, using PatchCore built from good boards only. The reported results are image AUROC 0.993, with 97 / 100 defective boards caught and 3 / 101 false alarms. The code for that run is not in this repository yet, so those numbers cannot be reproduced from here.
+
+![VisA PCB4 input and output](visa_patchcore/figures/io.png)
+
 ## Dataset
 DeepPCB, MIT License. Tang et al., *Online PCB Defect Detector on a New PCB
 Defect Dataset*, arXiv:1902.06197, 2019.
